@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Done Wale</title>
+  <meta name="description" content="Done Wale - प्रकृति की खोज">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a href="#home" class="brand">
+        <img src="done-wale-logo.webp" alt="Done Wale logo" class="brand-logo">
+        <span class="brand-copy">
+          <strong>Done Wale</strong>
+          <small data-i18n="brand.tagline">प्रकृति की खोज</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" data-i18n="menu">मेनू</button>
+
+      <div class="nav-links">
+        <a href="#home" data-i18n="nav.home">होम</a>
+        <a href="#about" data-i18n="nav.about">दोन के बारे में</a>
+        <a href="#explore" data-i18n="nav.nature">प्रकृति और सौंदर्य</a>
+        <a href="#explore" data-i18n="nav.culture">लोग और संस्कृति</a>
+        <a href="#villages" data-i18n="nav.villages">गांव</a>
+        <a href="#discover" data-i18n="nav.location">स्थान</a>
+        <a href="#stories" data-i18n="nav.blog">ब्लॉग</a>
+      </div>
+
+      <div class="language-toggle" aria-label="Language switcher">
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+        <button type="button" class="lang-btn active" data-lang="hi">HI</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1 data-i18n="hero.title">Done Wale</h1>
+        <p class="hero-subtitle" data-i18n="hero.subtitle">सिर्फ एक जगह नहीं, यह एक पहचान है</p>
+        <p class="hero-description" data-i18n="hero.description">दोन की अद्भुत सुंदरता की खोज करें, जो वाल्मीकि टाइगर रिजर्व के अंदर पश्चिम चंपारण, बिहार में स्थित है</p>
+        <a href="#about" class="cta-button" data-i18n="hero.cta">दोन की खोज करें</a>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="section-shell">
+        <h2 class="section-title" data-i18n="about.title">दोन के बारे में</h2>
+        <p class="section-intro" data-i18n="about.text">दोन प्राकृतिक सौंदर्य और सांस्कृतिक समृद्धि का एक क्षेत्र है, जो पश्चिम चंपारण, बिहार, भारत में स्थित है।</p>
+
+        <div class="stats-grid">
+          <article class="stat-card">
+            <div class="stat-number">24+</div>
+            <div class="stat-label" data-i18n="about.stat1">24+ गांव</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-number">∞</div>
+            <div class="stat-label" data-i18n="about.stat2">समृद्ध सांस्कृतिक विरासत</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-icon">🏞️</div>
+            <div class="stat-label" data-i18n="about.stat3">Natural Beauty</div>
+          </article>
+        </div>
+
+        <div class="about-detail-panel">
+          <div class="about-detail-block">
+            <h3 data-i18n="about.detail1Title">दोन क्या है?</h3>
+            <p data-i18n="about.detail1Text">दोन, बिहार के पश्चिमी चम्पारण ज़िले के रामनगर प्रखंड में स्थित एक खूबसूरत इलाका है। यह पूरा क्षेत्र वाल्मीकि टाइगर रिज़र्व के अंदर बसा हुआ है। यहाँ लगभग 24 से अधिक गाँव बसे हुए हैं, जिनकी कुल जनसंख्या करीब 40 से 50 हज़ार है।</p>
+          </div>
+
+          <div class="about-detail-block">
+            <h3 data-i18n="about.detail2Title">प्राकृतिक सुंदरता</h3>
+            <p data-i18n="about.detail2Text">दोन चारों ओर से घने जंगलों, नदियों और पहाड़ों से घिरा हुआ है। यही कारण है कि इस जगह का नाम दोन पड़ा—ऐसा हमारे बुज़ुर्गों का कहना है। इस इलाके की प्राकृतिक छटा इसे और भी अद्वितीय बनाती है। यहाँ का जंगल हरियाली से भरा है, नदियाँ कल-कल बहती हैं और पहाड़ इसकी सुंदरता में चार चाँद लगाते हैं।</p>
+          </div>
+
+          <div class="about-detail-block">
+            <h3 data-i18n="about.detail3Title">लोग और संस्कृति</h3>
+            <p data-i18n="about.detail3Text">दोन के लोग बेहद संत स्वभाव, ईमानदार और मेहनती होते हैं। कठिन परिस्थितियों के बावजूद वे अपनी मेहनत और सादगी के लिए जाने जाते हैं। गाँवों की आपसी एकजुटता और पारंपरिक संस्कृति आज भी यहाँ की सबसे बड़ी ताक़त है।</p>
+          </div>
+
+          <div class="about-detail-block">
+            <h3 data-i18n="about.detail4Title">भौगोलिक महत्व</h3>
+            <p data-i18n="about.detail4Text">दोन का एक और विशेष महत्व है—यहाँ से बिहार और भारत का अंतिम बिंदु माना जाता है। इसके बाद सीधे नेपाल की सीमा शुरू हो जाती है। इस तरह, दोन न सिर्फ प्राकृतिक रूप से समृद्ध है बल्कि भौगोलिक दृष्टि से भी बेहद महत्वपूर्ण स्थान रखता है।</p>
+          </div>
+        </div>
+
+        <div class="about-gallery">
+          <article class="about-photo-card">
+            <img src="about-done-1.jpg" alt="Cloudy farm landscape in Done" class="about-photo">
+            <div class="about-photo-copy">
+              <h3 data-i18n="about.gallery1Title">Changing Skies Over Done</h3>
+              <p data-i18n="about.gallery1Text">This view captures the dramatic sky and green fields of Done, showing how weather and land together shape the mood of the region.</p>
+            </div>
+          </article>
+
+          <article class="about-photo-card">
+            <img src="about-done-2.jpg" alt="Yellow flowers in Done fields" class="about-photo">
+            <div class="about-photo-copy">
+              <h3 data-i18n="about.gallery2Title">Seasonal Bloom</h3>
+              <p data-i18n="about.gallery2Text">The yellow flowering fields reflect the agricultural richness of Done and the quiet beauty found in everyday village landscapes.</p>
+            </div>
+          </article>
+
+          <article class="about-photo-card">
+            <img src="about-done-3.jpg" alt="River landscape in Done" class="about-photo">
+            <div class="about-photo-copy">
+              <h3 data-i18n="about.gallery3Title">River and Open Land</h3>
+              <p data-i18n="about.gallery3Text">The flowing river and open banks show how water remains central to life, farming, and movement across the Done region.</p>
+            </div>
+          </article>
+
+          <article class="about-photo-card">
+            <img src="about-done-4.jpg" alt="Rocky forest edge in Done" class="about-photo">
+            <div class="about-photo-copy">
+              <h3 data-i18n="about.gallery4Title">Forest Edge and Hill Face</h3>
+              <p data-i18n="about.gallery4Text">This rocky forest setting highlights the rugged terrain of Done, where streams, slopes, and greenery meet in one landscape.</p>
+            </div>
+          </article>
+
+          <article class="about-photo-card">
+            <img src="about-done-5.jpg" alt="Village road in Done" class="about-photo">
+            <div class="about-photo-copy">
+              <h3 data-i18n="about.gallery5Title">Road Through the Villages</h3>
+              <p data-i18n="about.gallery5Text">Local roads like this connect homes, fields, and nearby settlements, making everyday travel and village relationships possible.</p>
+            </div>
+          </article>
+
+          <article class="about-photo-card">
+            <img src="about-done-6.jpg" alt="Forest entry point in Done" class="about-photo">
+            <div class="about-photo-copy">
+              <h3 data-i18n="about.gallery6Title">Gateway to the Reserve Belt</h3>
+              <p data-i18n="about.gallery6Text">This entrance scene reflects Done's close relationship with the forest zone and the protective presence of the reserve landscape.</p>
+            </div>
+          </article>
+
+          <article class="about-photo-card">
+            <img src="about-done-7.jpg" alt="Rice field in Done" class="about-photo">
+            <div class="about-photo-copy">
+              <h3 data-i18n="about.gallery7Title">Fields of Daily Life</h3>
+              <p data-i18n="about.gallery7Text">The wet fields and growing crops represent the farming rhythm of Done, where agriculture remains central to livelihood and identity.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="explore-section" id="explore">
+      <div class="section-shell">
+        <h2 class="section-title en-title" data-i18n="explore.title">Explore Done</h2>
+
+        <div class="explore-grid">
+          <article class="explore-card interactive-card" data-post-id="river" tabindex="0" role="button" aria-label="Open nature and beauty stories">
+            <div class="card-image forest-scene"></div>
+            <div class="card-copy">
+              <h3 data-i18n="explore.card1.title">प्रकृति और सौंदर्य</h3>
+              <p data-i18n="explore.card1.text">जंगल, नदियां, और पहाड़</p>
+            </div>
+          </article>
+
+          <article class="explore-card interactive-card" data-post-id="festival" tabindex="0" role="button" aria-label="Open people and culture story">
+            <div class="card-image village-scene"></div>
+            <div class="card-copy">
+              <h3 data-i18n="explore.card2.title">लोग और संस्कृति</h3>
+              <p data-i18n="explore.card2.text">परंपराएं, ईमानदारी, और कड़ी मेहनत</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="discover-section" id="discover">
+      <div class="location-hero">
+        <div class="location-hero-overlay"></div>
+        <div class="location-hero-copy">
+          <h2 class="section-title en-title" data-i18n="location.heroTitle">Location</h2>
+          <p class="location-subtitle" data-i18n="location.heroSubtitle">India-Nepal Border Significance</p>
+        </div>
+      </div>
+
+      <div class="section-shell location-shell">
+        <p class="location-lead" data-i18n="location.lead">Done lies at the strategic India-Nepal border region, making it a unique cultural crossroads. The location has shaped the identity and traditions of its people.</p>
+
+        <div class="location-grid">
+          <div class="location-facts">
+            <h3 data-i18n="location.geoTitle">Geographic Location</h3>
+
+            <div class="fact-item">
+              <h4 data-i18n="location.stateLabel">State</h4>
+              <p data-i18n="location.stateValue">Bihar, India</p>
+            </div>
+
+            <div class="fact-item">
+              <h4 data-i18n="location.districtLabel">District</h4>
+              <p data-i18n="location.districtValue">West Champaran</p>
+            </div>
+
+            <div class="fact-item">
+              <h4 data-i18n="location.regionLabel">Region</h4>
+              <p data-i18n="location.regionValue">Valmiki Tiger Reserve Area</p>
+            </div>
+
+            <div class="fact-item">
+              <h4 data-i18n="location.coordinatesLabel">Coordinates</h4>
+              <p data-i18n="location.coordinatesValue">Approximately 27.5°N, 84.5°E</p>
+            </div>
+
+            <div class="fact-item">
+              <h4 data-i18n="location.elevationLabel">Elevation</h4>
+              <p data-i18n="location.elevationValue">150-500 meters above sea level</p>
+            </div>
+          </div>
+
+          <div class="location-image-card sunrise-scene"></div>
+        </div>
+
+        <div class="location-detail-section">
+          <h3 data-i18n="location.borderTitle">India-Nepal Border Significance</h3>
+          <div class="location-two-column">
+            <div>
+              <h4 data-i18n="location.borderCard1Title">Strategic Importance</h4>
+              <p data-i18n="location.borderCard1Text1">Done's location at the India-Nepal border makes it a region of significant strategic and cultural importance. The border region has historically served as a meeting point of different cultures, traditions, and trade routes.</p>
+              <p data-i18n="location.borderCard1Text2">The proximity to Nepal has influenced the region's culture, architecture, and traditions, creating a unique blend of Indian and Himalayan influences.</p>
+              <p data-i18n="location.borderCard1Text3">This strategic location has also made Done an important area for wildlife conservation and environmental protection efforts.</p>
+            </div>
+            <div>
+              <h4 data-i18n="location.borderCard2Title">Cultural Exchange</h4>
+              <p data-i18n="location.borderCard2Text1">The border region has facilitated centuries of cultural exchange between Indian and Nepali communities. This exchange is visible in the local language, customs, and traditions.</p>
+              <p data-i18n="location.borderCard2Text2">Many families have connections on both sides of the border, and traditional practices often reflect influences from both nations.</p>
+              <p data-i18n="location.borderCard2Text3">Trade and commerce have historically connected the region to broader Himalayan trade networks, bringing goods and ideas from across the region.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="reserve-panel">
+          <h3 data-i18n="location.reserveTitle">Valmiki Tiger Reserve</h3>
+          <p data-i18n="location.reserveText">Valmiki Tiger Reserve is one of India's most important wildlife sanctuaries, spanning across the India-Nepal border. Named after the ancient sage Valmiki, this reserve is a testament to the region's spiritual and natural heritage.</p>
+
+          <div class="reserve-stats">
+            <div class="reserve-stat">
+              <h4 data-i18n="location.reserveStat1Title">Area</h4>
+              <p data-i18n="location.reserveStat1Text">Approximately 880 square kilometers of protected forest area</p>
+            </div>
+            <div class="reserve-stat">
+              <h4 data-i18n="location.reserveStat2Title">Establishment</h4>
+              <p data-i18n="location.reserveStat2Text">Established in 1976 as a wildlife sanctuary, upgraded to Tiger Reserve in 2010</p>
+            </div>
+            <div class="reserve-stat">
+              <h4 data-i18n="location.reserveStat3Title">Wildlife</h4>
+              <p data-i18n="location.reserveStat3Text">Home to Bengal tigers, elephants, and over 300 bird species</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="location-detail-section">
+          <h3 data-i18n="location.climateTitle">Climate & Seasons</h3>
+          <div class="season-grid">
+            <article class="season-card">
+              <h4 data-i18n="location.season1Title">Monsoon (June-September)</h4>
+              <p data-i18n="location.season1Text">Heavy rainfall brings the landscape to life. Rivers swell with water, and the forests become lush and green. This is a crucial season for agriculture and wildlife.</p>
+            </article>
+            <article class="season-card">
+              <h4 data-i18n="location.season2Title">Winter (October-February)</h4>
+              <p data-i18n="location.season2Text">Cool, pleasant weather with clear skies. This is the best season for visiting Done, with comfortable temperatures and excellent visibility.</p>
+            </article>
+            <article class="season-card">
+              <h4 data-i18n="location.season3Title">Summer (March-May)</h4>
+              <p data-i18n="location.season3Text">Warm temperatures with occasional pre-monsoon showers. The region experiences significant heat, but early mornings and evenings remain pleasant.</p>
+            </article>
+            <article class="season-card">
+              <h4 data-i18n="location.season4Title">Spring (February-March)</h4>
+              <p data-i18n="location.season4Text">A beautiful transition season with blooming flowers and moderate temperatures. Perfect for nature walks and photography.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="location-detail-section">
+          <h3 data-i18n="location.reachTitle">How to Reach</h3>
+          <div class="location-two-column">
+            <div>
+              <h4 data-i18n="location.reach1Title">By Air</h4>
+              <p data-i18n="location.reach1Text">The nearest major airport is Patna International Airport (approximately 200 km away). From there, you can hire a taxi or take a bus to reach Done.</p>
+
+              <h4 data-i18n="location.reach2Title">By Road</h4>
+              <p data-i18n="location.reach2Text">Well-maintained roads connect Done to nearby towns and cities. Regular bus services are available from Patna, Muzaffarpur, and other nearby cities.</p>
+            </div>
+            <div>
+              <h4 data-i18n="location.reach3Title">By Train</h4>
+              <p data-i18n="location.reach3Text">Raxaul Railway Station is the nearest major railway station. Regular trains connect Raxaul to major Indian cities.</p>
+
+              <h4 data-i18n="location.reach4Title">Best Time to Visit</h4>
+              <p data-i18n="location.reach4Text">October to March is the ideal time to visit Done, with pleasant weather and clear skies perfect for exploring the region.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="villages-section" id="villages">
+      <div class="section-shell">
+        <h2 class="section-title" data-i18n="villages.title">दोन के प्रमुख गांव</h2>
+        <p class="section-intro" data-i18n="villages.text">ये दोन क्षेत्र के बड़े और महत्वपूर्ण गांव हैं, जो इसकी सामाजिक, सांस्कृतिक और ग्रामीण पहचान को मजबूत बनाते हैं।</p>
+
+        <div class="village-road-panel">
+          <img src="villages-road.jpg" alt="Village road in Done region" class="village-road-image">
+          <div class="village-road-copy">
+            <h3 data-i18n="villages.roadTitle">Village Road of Done</h3>
+            <p data-i18n="villages.roadText">This road reflects the rural lifeline of the Done region, connecting villages, forest edges, and everyday movement. It represents how local roads shape access, travel, and the shared rhythm of village life.</p>
+          </div>
+        </div>
+
+        <div class="village-grid">
+          <article class="village-card"><h3>Naurangiya Done</h3></article>
+          <article class="village-card"><h3>Gardi Done</h3></article>
+          <article class="village-card"><h3>Bankatwa Done</h3></article>
+          <article class="village-card"><h3>Gobarahia Done</h3></article>
+          <article class="village-card"><h3>Pipra Done</h3></article>
+          <article class="village-card"><h3>Sherwa Done</h3></article>
+          <article class="village-card"><h3>Dhayar Done</h3></article>
+          <article class="village-card"><h3>Khairahani Done</h3></article>
+          <article class="village-card"><h3>Semrahni Done</h3></article>
+          <article class="village-card"><h3>Dhokani Done</h3></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="stories-section" id="stories">
+      <div class="section-shell">
+        <p class="stories-intro" data-i18n="stories.intro">दोन से कहानियों के समृद्ध ताने-बाने की खोज करें। पारंपरिक गीतों से लेकर समकालीन आख्यानों तक, खोजें कि यह क्षेत्र वास्तव में क्या विशेष बनाता है।</p>
+
+        <div class="filter-row">
+          <button class="filter-chip active" type="button" data-i18n="stories.filter1">All</button>
+          <button class="filter-chip" type="button" data-i18n="stories.filter2">Stories</button>
+          <button class="filter-chip" type="button" data-i18n="stories.filter3">Songs</button>
+          <button class="filter-chip" type="button" data-i18n="stories.filter4">News</button>
+        </div>
+
+        <div class="stories-grid">
+          <article class="story-card interactive-card" data-post-id="valmiki" tabindex="0" role="button" aria-label="Open Valmiki story card">
+            <div class="story-image sunrise-scene"></div>
+            <div class="story-body">
+              <span class="story-tag" data-i18n="stories.card1.tag">Story</span>
+              <h3 data-i18n="stories.card1.title">The Legend of Valmiki: A Sacred Connection</h3>
+              <p data-i18n="stories.card1.text">Discover the ancient legend of sage Valmiki and how it shaped the spiritual identity of Done.</p>
+              <div class="story-meta">
+                <span data-i18n="stories.card1.author">Local Historian</span>
+                <span>3/15/2024</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="story-card interactive-card" data-post-id="farming" tabindex="0" role="button" aria-label="Open farming story card">
+            <div class="story-image river-scene"></div>
+            <div class="story-body">
+              <span class="story-tag" data-i18n="stories.card2.tag">News</span>
+              <h3 data-i18n="stories.card2.title">Traditional Farming Practices of Done</h3>
+              <p data-i18n="stories.card2.text">Learn about the sustainable agricultural methods that have sustained communities for generations.</p>
+              <div class="story-meta">
+                <span data-i18n="stories.card2.author">Agricultural Expert</span>
+                <span>3/10/2024</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="story-card interactive-card" data-post-id="song" tabindex="0" role="button" aria-label="Open song story card">
+            <div class="story-image village-scene"></div>
+            <div class="story-body">
+              <span class="story-tag" data-i18n="stories.card3.tag">Song</span>
+              <h3 class="accent-title" data-i18n="stories.card3.title">Done Ka Geet: Songs of the Soil</h3>
+              <p data-i18n="stories.card3.text">Explore the traditional folk songs that celebrate the beauty and spirit of Done.</p>
+              <div class="story-meta">
+                <span data-i18n="stories.card3.author">Folk Musician</span>
+                <span>3/5/2024</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="story-card interactive-card" data-post-id="wildlife" tabindex="0" role="button" aria-label="Open wildlife story card">
+            <div class="story-image forest-scene"></div>
+            <div class="story-body">
+              <span class="story-tag" data-i18n="stories.card4.tag">News</span>
+              <h3 data-i18n="stories.card4.title">Wildlife Conservation Efforts in Valmiki Tiger Reserve</h3>
+              <p data-i18n="stories.card4.text">Recent initiatives to protect endangered species and preserve the natural habitat.</p>
+              <div class="story-meta">
+                <span data-i18n="stories.card4.author">Wildlife Conservationist</span>
+                <span>2/28/2024</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="story-card interactive-card" data-post-id="river" tabindex="0" role="button" aria-label="Open River's Gift article">
+            <div class="story-image river-scene"></div>
+            <div class="story-body">
+              <span class="story-tag" data-i18n="stories.card5.tag">Story</span>
+              <h3 data-i18n="stories.card5.title">The River's Gift: Stories from the Riverbank</h3>
+              <p data-i18n="stories.card5.text">Tales of life, livelihood, and connection to the rivers of Done.</p>
+              <div class="story-meta">
+                <span data-i18n="stories.card5.author">River Community</span>
+                <span>2/20/2024</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="story-card interactive-card" data-post-id="festival" tabindex="0" role="button" aria-label="Open festival article">
+            <div class="story-image village-scene"></div>
+            <div class="story-body">
+              <span class="story-tag" data-i18n="stories.card6.tag">News</span>
+              <h3 data-i18n="stories.card6.title">Celebrating Done: Festival Season in Full Swing</h3>
+              <p data-i18n="stories.card6.text">How communities come together to celebrate traditions and strengthen bonds.</p>
+              <div class="story-meta">
+                <span data-i18n="stories.card6.author">Cultural Reporter</span>
+                <span>2/12/2024</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="post-modal" id="post-modal" aria-hidden="true">
+      <div class="post-modal-backdrop" data-close-post></div>
+      <div class="post-modal-panel" role="dialog" aria-modal="true" aria-labelledby="post-modal-title">
+        <button type="button" class="post-modal-close" data-close-post aria-label="Close post">×</button>
+        <img src="" alt="" class="post-modal-image" id="post-modal-image">
+        <div class="post-modal-body">
+          <span class="story-tag" id="post-modal-tag"></span>
+          <h2 class="blog-title" id="post-modal-title"></h2>
+          <div class="blog-meta">
+            <span id="post-modal-author"></span>
+            <span id="post-modal-date"></span>
+          </div>
+          <div class="blog-divider"></div>
+          <div class="blog-copy" id="post-modal-copy"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="video-section" id="videos">
+      <div class="section-shell">
+        <h2 class="section-title en-title" data-i18n="video.title">Watch Done Wale</h2>
+        <p class="section-intro" data-i18n="video.text">Watch stories, culture, and nature from the official Done Wale YouTube channel.</p>
+
+        <div class="video-layout">
+          <div class="video-frame-wrap">
+            <iframe
+              class="video-frame"
+              src="https://www.youtube.com/embed/KMVSiYj43Co"
+              title="Done Wale YouTube video"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen></iframe>
+          </div>
+
+          <div class="video-links-card">
+            <h3 data-i18n="video.followTitle">Follow Done Wale Online</h3>
+            <p data-i18n="video.followText">Stay connected through Facebook, Instagram, and YouTube for updates, stories, and videos.</p>
+            <div class="video-link-list">
+              <a href="https://www.facebook.com/donewaleofficial/directory_links" target="_blank" rel="noreferrer" class="social-link-btn">Facebook</a>
+              <a href="https://www.instagram.com/done.wale.official?igsh=a2pqcG4zMXY0dm9j" target="_blank" rel="noreferrer" class="social-link-btn">Instagram</a>
+              <a href="https://www.youtube.com/@done.wale.official" target="_blank" rel="noreferrer" class="social-link-btn">YouTube</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-gallery">
+          <article class="video-card">
+            <div class="video-frame-wrap">
+              <iframe
+                class="video-frame"
+                src="https://www.youtube.com/embed/elx1Y3e8hds"
+                title="Featured Done Wale YouTube video"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen></iframe>
+            </div>
+            <div class="video-card-body">
+              <span class="story-tag" data-i18n="video.youtubeTag">YouTube</span>
+              <h3 data-i18n="video.youtubeTitle">Featured YouTube Video</h3>
+              <p data-i18n="video.youtubeText">Watch this featured video from Done Wale on YouTube.</p>
+              <a href="https://youtu.be/elx1Y3e8hds?si=ZKjpughT9hVFm1Q9" target="_blank" rel="noreferrer" class="social-link-btn" data-i18n="video.watchYoutube">Watch on YouTube</a>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <div class="video-frame-wrap facebook-video-wrap">
+              <iframe
+                class="video-frame"
+                src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fv%2F1Cw23uTbQH%2F&show_text=false&width=1280"
+                title="Featured Done Wale Facebook video"
+                loading="lazy"
+                allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+                allowfullscreen></iframe>
+            </div>
+            <div class="video-card-body">
+              <span class="story-tag" data-i18n="video.facebookTag">Facebook</span>
+              <h3 data-i18n="video.facebookTitle">Featured Facebook Video</h3>
+              <p data-i18n="video.facebookText">Open the official Done Wale Facebook video and watch it directly on Facebook.</p>
+              <a href="https://www.facebook.com/share/v/1Cw23uTbQH/" target="_blank" rel="noreferrer" class="social-link-btn" data-i18n="video.watchFacebook">Watch on Facebook</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-shell">
+      <div class="footer-brand">
+        <h3>Done Wale</h3>
+        <p data-i18n="brand.tagline">प्रकृति की खोज</p>
+        <p data-i18n="footer.line">दोन - हमारी पहचान, हमारी मिट्टी</p>
+      </div>
+
+      <div class="footer-links">
+        <h4 data-i18n="footer.quick">Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#explore">Nature</a>
+        <a href="#explore">Culture</a>
+      </div>
+
+      <div class="footer-links">
+        <h4 data-i18n="footer.more">More</h4>
+        <a href="#discover" data-i18n="footer.location">Location</a>
+        <a href="#stories">Blog</a>
+        <a href="#discover">Contact</a>
+        <a href="#stories">Gallery</a>
+      </div>
+
+      <div class="footer-links">
+        <h4 data-i18n="footer.follow">Follow Us</h4>
+        <div class="social-row">
+          <a href="https://www.facebook.com/donewaleofficial/directory_links" target="_blank" rel="noreferrer" aria-label="Done Wale Facebook" class="social-icon facebook-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M13.5 21v-7h2.3l.4-3h-2.7V9.2c0-.9.3-1.5 1.6-1.5H16V5.1c-.4-.1-1.3-.1-2.2-.1-2.2 0-3.8 1.3-3.8 3.9V11H8v3h2v7h3.5Z"></path>
+            </svg>
+          </a>
+          <a href="https://www.instagram.com/done.wale.official?igsh=a2pqcG4zMXY0dm9j" target="_blank" rel="noreferrer" aria-label="Done Wale Instagram" class="social-icon instagram-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7.5 3h9A4.5 4.5 0 0 1 21 7.5v9a4.5 4.5 0 0 1-4.5 4.5h-9A4.5 4.5 0 0 1 3 16.5v-9A4.5 4.5 0 0 1 7.5 3Zm0 1.8A2.7 2.7 0 0 0 4.8 7.5v9a2.7 2.7 0 0 0 2.7 2.7h9a2.7 2.7 0 0 0 2.7-2.7v-9a2.7 2.7 0 0 0-2.7-2.7h-9Zm4.5 2.7A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5Zm0 1.8A2.7 2.7 0 1 0 14.7 12 2.7 2.7 0 0 0 12 9.3Zm4.8-2.25a1.05 1.05 0 1 1-1.05 1.05 1.05 1.05 0 0 1 1.05-1.05Z"></path>
+            </svg>
+          </a>
+          <a href="https://www.youtube.com/@done.wale.official" target="_blank" rel="noreferrer" aria-label="Done Wale YouTube" class="social-icon youtube-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21.6 7.2a2.9 2.9 0 0 0-2-2C17.8 4.8 12 4.8 12 4.8s-5.8 0-7.6.4a2.9 2.9 0 0 0-2 2A30 30 0 0 0 2 12a30 30 0 0 0 .4 4.8 2.9 2.9 0 0 0 2 2c1.8.4 7.6.4 7.6.4s5.8 0 7.6-.4a2.9 2.9 0 0 0 2-2A30 30 0 0 0 22 12a30 30 0 0 0-.4-4.8ZM10 15.5v-7l6 3.5-6 3.5Z"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Done Wale - Discover Nature. All rights reserved.</p>
+      <div class="footer-policy">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
